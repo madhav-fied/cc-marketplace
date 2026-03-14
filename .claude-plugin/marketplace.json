@@ -1,0 +1,1 @@
+{"name": "cc-marketplace", "owner": {"name": "madhav-fied"}, "plugins": [{"name": "quality-review-plugin", "source": "./plugins/quality-review-plugin", "description": "Adds a /quality-review skill"}]}
